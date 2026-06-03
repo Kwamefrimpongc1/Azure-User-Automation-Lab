@@ -1,43 +1,84 @@
 # Azure User Automation Lab
 
 ## Overview
-This project demonstrates how to automate user creation and group assignment in Microsoft Entra ID using PowerShell and Microsoft Graph.
 
-## Tools Used
-- Microsoft Azure
-- Microsoft Entra ID
-- PowerShell 7
-- Microsoft Graph PowerShell SDK
-- VS Code
-- GitHub
+This project demonstrates how to automate user provisioning and group assignment in Microsoft Entra ID using PowerShell and Microsoft Graph.
 
-## What This Lab Does
-- Connects to Microsoft Graph
-- Creates security groups in Microsoft Entra ID
-- Creates users from a CSV file
-- Assigns users to groups based on department
-- Verifies group membership
+The lab simulates a real-world identity and access management (IAM) environment where users are created from a CSV file and automatically assigned to security groups based on department.
 
-## Groups Created
-- IT Support
-- Security Team
-- HR Department
+## Technologies Used
 
-## Files
-- `users.csv` - List of users and departments
-- `create-users.ps1` - Creates users from the CSV file
-- `assign-groups.ps1` - Assigns users to groups
-- `README.md` - Project documentation
+* Microsoft Azure
+* Microsoft Entra ID
+* Microsoft Graph PowerShell SDK
+* PowerShell 7
+* Git
+* GitHub
+* Visual Studio Code
+
+## Features
+
+* Create users from a CSV file
+* Create security groups
+* Automatically assign users to groups
+* Prevent duplicate user creation
+* Verify group membership
+* Manage identities using Microsoft Graph
+
+## Project Structure
+
+Azure-User-Automation-Lab/
+
+* users.csv
+* create-users.ps1
+* assign-groups.ps1
+* README.md
+
+## Security Groups Created
+
+* IT Support
+* Security Team
+* HR Department
+
+## Sample Users Created
+
+* John Doe
+* Jane Smith
+* Mike Brown
+* Sarah Jones
+* David Lee
+* Emily Davis
+
+## How to Run
+
+Connect to Microsoft Graph:
+
+Connect-MgGraph -TenantId "<TenantID>" -Scopes "User.ReadWrite.All","Group.ReadWrite.All","Directory.ReadWrite.All" -UseDeviceCode
+
+Create users:
+
+./create-users.ps1
+
+Assign users to groups:
+
+./assign-groups.ps1
 
 ## Skills Demonstrated
-- Identity and Access Management
-- User provisioning
-- Group management
-- PowerShell scripting
-- Microsoft Graph automation
-- Cloud administration basics
 
-## Commands Used
+* Identity and Access Management (IAM)
+* Microsoft Entra ID Administration
+* User Provisioning
+* Group Management
+* PowerShell Automation
+* Microsoft Graph API
+* Git Version Control
+* Cloud Administration
 
-```powershell
-Connect-MgGraph -TenantId "a1b0866b-6ee3-4316-a194-23fc2c666afa" -Scopes "User.ReadWrite.All","Group.ReadWrite.All","Directory.ReadWrite.All" -UseDeviceCode
+## Results
+
+Successfully automated user creation and department-based group assignment using Microsoft Entra ID and PowerShell.
+
+## Author
+
+Christopher Frimpong
+Security+ Certified | U.S. Army Transitioning Service Member | Cloud & Infrastructure Enthusiast
